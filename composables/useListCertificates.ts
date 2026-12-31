@@ -9,14 +9,6 @@ export const useListCertificates = () => {
     cert_url: string;
   }[] = [
     {
-      title: "Ruby Fundamental Programming",
-      instructor: "",
-      cert_id: "",
-      cert_type: "School",
-      cert_url:
-        "https://files.dimasroger.com/portofolio-v4/certificate/Sertifikat_Ruby.pdf",
-    },
-    {
       title: "React - The Complete Guide with React Hook Redux",
       instructor: "Kim Chen",
       cert_id: "UC-52a04eac-7795-4ae8-a796-b8997e729593",
