@@ -1,6 +1,6 @@
 ---
 title: "Harianku"
-summary: "<p>HarianKu is a <strong>mobile-first web app</strong> that helps users build consistent daily habits — plan weekly meals, track workouts, and manage pantry stock, all in one cheerful and easy-to-use platform. Built as a solo portfolio project using <strong>Next.js 14, Supabase, Cloudinary, and Cloudflare AI</strong>, featuring a streak &amp; reward system, AI-powered weekly summary, and a UX designed to be minimal, fun, and actually enjoyable to use every day.</p>"
+summary: "<p>A mobile-first app for planning weekly meals, tracking pantry stock and logging workouts. Stock updates when a recipe is cooked, and AI writes a weekly summary. Designed and built solo with Next.js.</p>"
 image: "/media/project/1780765887_4523be12-9a19-44eb-95c1-0ba5d8e98e5d.webp"
 repositoryUrl: null
 websiteUrl: "https://harianku.dimasroger.my.id"

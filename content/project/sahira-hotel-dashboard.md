@@ -1,6 +1,6 @@
 ---
 title: "Sahira Hotel Dashboard"
-summary: "<p>Developed <strong>Sahira Hotel Dashboard</strong>: a full-stack system to optimize hotel F&amp;B operations. It manages customer orders, kitchen recipes, inventory, and purchase orders, built using Vue.js, Tailwind, Pinia (frontend) with Laravel &amp; MySQL (backend).</p>"
+summary: "<p>A dashboard for a hotel's kitchen and restaurant team. I built it full-stack: orders, recipes, stock and purchase orders, with role-based access. Built with Vue, Laravel and MySQL.</p>"
 image: "/media/project/1780666189_db322fe0-d85a-4428-b07a-374fa0185a76.webp"
 repositoryUrl: null
 websiteUrl: null
@@ -35,7 +35,7 @@ As a full-stack developer on this project, I implemented a range of functionalit
 
 - **Purchase Order Management:** Streamlines the process of creating and managing purchase orders for ingredients and supplies.
 
-- **User Authentication & Authorization:** Secure login (as seen in `Login.png`) and role-based access control for different user types (e.g., kitchen staff, admin).
+- **User Authentication & Authorization:** Secure login and role-based access control for different user types (e.g., kitchen staff, admin).
 
 ---
 

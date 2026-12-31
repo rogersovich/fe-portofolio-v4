@@ -10,6 +10,7 @@ export interface TPublicProject {
   title: string;
   summary: string;
   image_url: string;
+  project_type: string;
   repository_url: string;
   website_url: string;
   slug: string;

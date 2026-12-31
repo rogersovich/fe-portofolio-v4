@@ -9,6 +9,7 @@ const techIconMap: Record<string, string> = {
   'chakra-ui': '/images/tech/chakra-ui.png',
   'react-js': '/images/tech/react.png',
   'angular-js': '/images/tech/angular.png',
+  'angular': '/images/tech/angular.png',
   'vue': '/images/tech/vue.png',
   'typescript': '/images/tech/typescript.png',
   'tailwind': '/images/tech/tailwindcss.png',

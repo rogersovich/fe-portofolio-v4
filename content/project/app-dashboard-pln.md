@@ -1,6 +1,6 @@
 ---
 title: "Dashboard PLN"
-summary: "<p>I build and implemented a multi-role management system (Super Admin, Vendor, and Approval Committees), featuring real-time S-curve analytics, a 3-level e-signature workflow, and Excel integration</p>"
+summary: "<p>Project monitoring dashboard for PLN, Indonesia's state electricity company. I built role-based access, S-curve reports, three-level e-signature approval and Excel import/export. Built with Vue, Laravel and PostgreSQL.</p>"
 image: "/media/project/1780664622_18c8f6e5-041e-434f-8218-fb0904a5517d.webp"
 repositoryUrl: null
 websiteUrl: null
@@ -69,7 +69,7 @@ The dashboard provided an **executive overview** of all projects, featuring:
 
 - Advanced Data Visualization:
 
-    - 📊 **S-Curve Reports** (performance trends over time) – Built with **ApexCharts.**
+    - 📊 **S-Curve Reports** (performance trends over time) – Built with **Chart.js.**
 
     - 🗓️ **Milestone Timelines** (Gantt-style tracking).
 

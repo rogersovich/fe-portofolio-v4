@@ -1,7 +1,8 @@
 ---
 title: "Learning Management System"
-summary: "<p>As a Frontend Developer, I built a comprehensive <strong>Learning Management System</strong> using <strong>React.js, React Redux, and Chakra UI</strong>, backed by <strong>Golang</strong> and <strong>PostgreSQL</strong>. This platform centralizes academic administration, offering features for student task management, scheduling, and financial reporting, significantly enhancing efficiency for educational institutions.</p>"
+summary: "<p>A school platform for admins, teachers and students. I built the frontend for schedules, assignments, student registration and finance reports. Built with React, Redux and Chakra UI, with a Go backend.</p>"
 image: "/media/project/1780665562_d1f613a6-2307-4763-8c12-05382ba04e2b.webp"
+projectType: "Work"
 repositoryUrl: null
 websiteUrl: null
 technologies:

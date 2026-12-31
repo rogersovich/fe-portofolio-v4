@@ -25,6 +25,8 @@ export default defineContentConfig({
       schema: z.object({
         summary: z.string(),
         image: z.string(),
+        // Label on the detail page: "Personal" or "Work"
+        projectType: z.string().default("Personal"),
         repositoryUrl: z.string().nullable().optional(),
         websiteUrl: z.string().nullable().optional(),
         technologies: z.array(z.string()).default([]),

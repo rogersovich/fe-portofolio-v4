@@ -1,7 +1,8 @@
 ---
 title: "Sininis Contributor"
-summary: "<p>As a Frontend Developer, I built <strong>Sininis Contributor</strong>: a platform connecting users to job campaigns, with features for search, creation, profile management, and a full coin system (top-up, exchange, withdraw, loyalty). Developed with React.js, Tailwind CSS, TypeScript, Express.js, and MySQL.</p>"
+summary: "<p>A platform where people find and join paid job campaigns. I built the frontend: campaign search and creation, profiles, and a coin system with top-up, exchange and withdrawal. Built with React and TypeScript.</p>"
 image: "/media/project/1780665023_7a09e43b-c5bb-40f3-aab3-856e5af74fa3.webp"
+projectType: "Work"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -25,15 +26,15 @@ The **Sininis Contributor** project was developed to create a robust and user-fr
 
 As a **Frontend Developer** for **Sininis Contributor**, I focused on building an intuitive and highly interactive user experience for its core functionalities:
 
-- **Secure Authentication:** Features robust Login and Register flows for user access (`Auth.png`).
+- **Secure Authentication:** Login and register flows for user access.
 
 - **Job Campaign/Project Creation:** Allows users to create and publish new job campaigns or projects, detailing requirements and rewards.
 
-- **Job Campaign/Project Search:** Provides a comprehensive search and Browse interface for users to find available job campaigns or projects.
+- **Job Campaign/Project Search:** Lets users search and browse available job campaigns or projects.
 
 - **Profile & Bio Editing:** Enables users to personalize their profiles and update their bios, enhancing their professional representation.
 
-- **Coin Management (Top Up, Exchange, Withdraw):** Implements a full virtual currency system allowing users to top up their balance, exchange coins (likely for other digital assets or cash equivalents), and withdraw earnings.
+- **Coin Management (Top Up, Exchange, Withdraw):** Implements a full virtual currency system allowing users to top up their balance, exchange coins, and withdraw earnings.
 
 - **Loyalty Program:** Integrates a rewarding loyalty system, such as daily diamond claims and task-based rewards, to incentivize user engagement.
 
@@ -75,6 +76,6 @@ This project provided a significant opportunity to deepen my skills and understa
 
 ---
 
-> ### **Screenshoots**
+> ### **Screenshots**
 
 ![A image](/media/project/1780664931_f02cc439-d072-4452-a498-ad6d5858cd36.webp)![A image](/media/project/1780664948_45e92c0d-a1f0-4dc8-9118-132d48e32d58.webp)![A image](/media/project/1780664973_d1c0e430-598c-4b08-86c7-a60c4887fb24.webp)![A image](/media/project/1780664989_8c775cfa-4985-48bf-8d79-49fae0be861e.webp)![A image](/media/project/1780664997_d3d3d804-a96c-4af7-bcaf-2a5cffc7f460.webp)![A image](/media/project/1780665019_c6070b26-37a5-4149-b3ca-5e892ce2caf2.webp)

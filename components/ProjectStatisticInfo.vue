@@ -8,7 +8,7 @@
           class="icon-statistic group-hover:text-orange-400"
         />
         <span class="text-statistic">
-          Personal
+          {{ project.project_type }}
         </span>
       </div>
     </div>

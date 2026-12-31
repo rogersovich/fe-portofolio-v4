@@ -1,6 +1,6 @@
 ---
 title: "Kalend"
-summary: "<p>Kalend is a digital calendar platform for Indonesia and Malaysia that helps office workers actively plan their leaves, long weekends, and work schedules — not just look up public holidays.</p><p>The platform combines official holiday data, Javanese calendar system, planning tools (Leave Optimizer, Date Calculator, Weton Checker), and personal events in one modern interface. It also provides a Public REST API with full documentation for developers integrating holiday data into HR systems or payroll applications.</p>"
+summary: "<p>A calendar for Indonesia and Malaysia that helps people plan leave and long weekends. Includes a leave optimizer, Javanese calendar, PDF export and a public holiday API. Designed and built solo with Next.js.</p>"
 image: "/media/project/1780761774_1016bba0-37d2-4cd8-9813-388ad862e7dc.webp"
 repositoryUrl: null
 websiteUrl: "https://kalend.dimasroger.my.id/"
