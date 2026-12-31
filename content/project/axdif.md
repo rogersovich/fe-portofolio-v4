@@ -1,7 +1,7 @@
 ---
 title: "Axdif"
 summary: "<p>A workforce management platform for tasks, attendance, leave, overtime and claims. I work on the frontend and upgraded it from Angular 12 to 22, and also build backend features in Go and Laravel.</p>"
-image: "/images/projects/axdif.png"
+image: "/images/projects/axdif-cover.webp"
 projectType: "Work"
 repositoryUrl: null
 websiteUrl: "https://axdif.com/"
