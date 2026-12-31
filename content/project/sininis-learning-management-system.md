@@ -1,7 +1,7 @@
 ---
 title: "Sininis - Learning Management System"
 summary: "<p>The <strong>Sininis LMS</strong> project was developed to provide a comprehensive and engaging platform for online learning. It addresses the common challenge of delivering structured educational content while offering flexibility and personalized learning paths. The primary goal was to create an intuitive system where users can easily discover, purchase, consume, and interact with various learning materials, fostering continuous skill development and knowledge acquisition through a modern, accessible interface.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666512/project/1780666512_6fcc7d58-7af1-4bfc-8cc3-1e36c24635a4.png"
+image: "/media/project/1780666512_6fcc7d58-7af1-4bfc-8cc3-1e36c24635a4.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -79,4 +79,4 @@ This project was an invaluable learning experience that significantly enhanced m
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666465/project/1780666464_65fc808d-3a07-4101-9289-bebeb5612a19.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666486/project/1780666486_94539a7f-165d-4a9e-b825-f9dfcaa1edb4.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666495/project/1780666495_5038b42f-c0f6-405d-89a4-4f444c0f9d42.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666506/project/1780666505_1c6f23fe-efd6-4e73-bd98-4e590db206d0.png)
+![A image](/media/project/1780666464_65fc808d-3a07-4101-9289-bebeb5612a19.webp)![A image](/media/project/1780666486_94539a7f-165d-4a9e-b825-f9dfcaa1edb4.webp)![A image](/media/project/1780666495_5038b42f-c0f6-405d-89a4-4f444c0f9d42.webp)![A image](/media/project/1780666505_1c6f23fe-efd6-4e73-bd98-4e590db206d0.webp)

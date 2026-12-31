@@ -1,7 +1,7 @@
 ---
 title: "Sahira Hotel Dashboard"
 summary: "<p>Developed <strong>Sahira Hotel Dashboard</strong>: a full-stack system to optimize hotel F&amp;B operations. It manages customer orders, kitchen recipes, inventory, and purchase orders, built using Vue.js, Tailwind, Pinia (frontend) with Laravel &amp; MySQL (backend).</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666189/project/1780666189_db322fe0-d85a-4428-b07a-374fa0185a76.png"
+image: "/media/project/1780666189_db322fe0-d85a-4428-b07a-374fa0185a76.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -77,4 +77,4 @@ This project provided significant growth opportunities and invaluable insights i
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666118/project/1780666118_6900d487-9e4a-4788-bc41-d45f5bb5edfd.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666134/project/1780666134_aaf0363e-0e6c-4369-9c3f-4fe36f41d29a.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666144/project/1780666144_daabdf96-ca52-43eb-9b4d-54dddcce8e19.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666153/project/1780666152_8096464d-575e-44e9-a131-93c60b2104fd.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666163/project/1780666163_47e4ffbd-44ce-412b-b091-3947ab257478.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666176/project/1780666176_f0f9aed1-9a98-4d33-a85b-9038ad6fe1e1.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666184/project/1780666184_1d9358ca-da5e-4f64-b024-60605fad112d.png)
+![A image](/media/project/1780666118_6900d487-9e4a-4788-bc41-d45f5bb5edfd.webp)![A image](/media/project/1780666134_aaf0363e-0e6c-4369-9c3f-4fe36f41d29a.webp)![A image](/media/project/1780666144_daabdf96-ca52-43eb-9b4d-54dddcce8e19.webp)![A image](/media/project/1780666152_8096464d-575e-44e9-a131-93c60b2104fd.webp)![A image](/media/project/1780666163_47e4ffbd-44ce-412b-b091-3947ab257478.webp)![A image](/media/project/1780666176_f0f9aed1-9a98-4d33-a85b-9038ad6fe1e1.webp)![A image](/media/project/1780666184_1d9358ca-da5e-4f64-b024-60605fad112d.webp)

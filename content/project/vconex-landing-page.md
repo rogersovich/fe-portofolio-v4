@@ -1,7 +1,7 @@
 ---
 title: "Vconex Landing Page"
 summary: "<p>Developed <strong>Vconex Landing Page</strong> using <strong>React.js &amp; Tailwind CSS</strong>. As Frontend Developer, I built this company profile website, showcasing services, projects, and contact info, ensuring a responsive and performant user experience. Enhanced my React and Tailwind skills.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666895/project/1780666894_95371dd9-618f-432c-8bf9-88bb88503d44.png"
+image: "/media/project/1780666894_95371dd9-618f-432c-8bf9-88bb88503d44.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -82,4 +82,4 @@ Developing the Vconex Landing Page was a valuable learning experience that signi
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666875/project/1780666873_f810bd37-2932-45f6-971a-713c61c24c9e.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666882/project/1780666882_6cd14ebb-0921-4470-a33a-17d1908684ec.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666890/project/1780666888_8387efbe-6777-4b33-8fb3-f9aa896b3ff5.png)
+![A image](/media/project/1780666873_f810bd37-2932-45f6-971a-713c61c24c9e.webp)![A image](/media/project/1780666882_6cd14ebb-0921-4470-a33a-17d1908684ec.webp)![A image](/media/project/1780666888_8387efbe-6777-4b33-8fb3-f9aa896b3ff5.webp)

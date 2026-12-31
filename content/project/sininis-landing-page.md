@@ -1,7 +1,7 @@
 ---
 title: "Sininis Landing Page"
 summary: "<p>Developed <strong>Sininis Landing Page</strong> using <strong>Vue.js, Tailwind CSS, &amp; TypeScript</strong>. As Frontend Developer, I built a user-friendly site showcasing Sininis's social media management features, client success, and partnership. Gained expertise in responsive design and robust frontend development.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666779/project/1780666779_93f4243d-189f-470c-83d2-e534c27a79b0.png"
+image: "/media/project/1780666779_93f4243d-189f-470c-83d2-e534c27a79b0.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -93,4 +93,4 @@ Developing the Sininis Landing Page was an incredibly rewarding experience, and 
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666741/project/1780666739_dd46227e-219f-4e6e-b01d-0d6bcaa9e9b3.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666749/project/1780666748_c0124b47-f41d-490d-955d-ec184fc2123e.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666758/project/1780666758_16d67562-a189-4311-8bae-0281785df2e4.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666766/project/1780666766_29509e30-af0b-4434-a29a-8903b506c273.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666775/project/1780666774_7dad9466-a664-42a6-83f6-54e53b05e53d.png)
+![A image](/media/project/1780666739_dd46227e-219f-4e6e-b01d-0d6bcaa9e9b3.webp)![A image](/media/project/1780666748_c0124b47-f41d-490d-955d-ec184fc2123e.webp)![A image](/media/project/1780666758_16d67562-a189-4311-8bae-0281785df2e4.webp)![A image](/media/project/1780666766_29509e30-af0b-4434-a29a-8903b506c273.webp)![A image](/media/project/1780666774_7dad9466-a664-42a6-83f6-54e53b05e53d.webp)

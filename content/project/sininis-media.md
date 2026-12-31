@@ -1,7 +1,7 @@
 ---
 title: "Sininis Media"
 summary: "<p>As a Frontend Developer, I built <strong>Sininis Media</strong>, a creative platform for digital content. It offers curated photos/captions, a caption builder, and coin top-up. Developed with Vue.js, Tailwind CSS, Vuetify (frontend), Laravel, and MySQL.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666644/project/1780666643_ad8764b9-758b-4bb9-bc02-88658e5052b7.png"
+image: "/media/project/1780666643_ad8764b9-758b-4bb9-bc02-88658e5052b7.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -77,4 +77,4 @@ This project was a valuable experience that significantly enhanced my frontend d
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666608/project/1780666606_769f1e2b-c1f7-4679-91e4-e9be606ae9a3.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666620/project/1780666620_753f306f-b11c-42d6-a93d-569d38439bf3.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666629/project/1780666628_ea729f15-663b-492f-b42b-54bc46268c59.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666639/project/1780666639_ed3bda2b-ae83-4baf-8fb5-41886c2b16f4.png)
+![A image](/media/project/1780666606_769f1e2b-c1f7-4679-91e4-e9be606ae9a3.webp)![A image](/media/project/1780666620_753f306f-b11c-42d6-a93d-569d38439bf3.webp)![A image](/media/project/1780666628_ea729f15-663b-492f-b42b-54bc46268c59.webp)![A image](/media/project/1780666639_ed3bda2b-ae83-4baf-8fb5-41886c2b16f4.webp)

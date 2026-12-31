@@ -1,7 +1,7 @@
 ---
 title: "Persisting Zustand State with localStorage in Next.js 16"
 summary: "<hr><p><strong>Tired of your app losing state on every page refresh?</strong> In this guide, we dive into one of the most practical Zustand tricks for Next.js 16 — persisting state to localStorage using Zustand's built-in <code>persist</code> middleware. No extra packages, no complicated setup. We'll walk you through building a real counter app, handling the tricky hydration mismatch that trips up most Next.js developers, and even show you how to selectively persist only the data you need. By the end, your app's state will survive refreshes, tab closes, and everything in between — exactly the way users expect it to.</p>"
-banner: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780768211/blog/1780768208_9c6209ee-2ae8-44bb-9050-03d5fc57cc90.png"
+banner: "/media/blog/1780768208_9c6209ee-2ae8-44bb-9050-03d5fc57cc90.webp"
 author: "Dimas Roger Widianto"
 topics:
   - "Frontend"

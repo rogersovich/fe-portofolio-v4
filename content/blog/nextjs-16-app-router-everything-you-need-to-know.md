@@ -1,7 +1,7 @@
 ---
 title: "Next.js 16 App Router: Everything You Need to Know"
 summary: "<p>The App Router is the heart of modern <strong>Next.js 16</strong> development — and once you understand it, everything just clicks. This guide walks you through everything you need to know: from the new file-based folder structure and powerful nested layouts, to the game-changing Server vs Client Components model, intuitive data fetching with async/await, and built-in loading and error handling. Whether you're migrating from the Pages Router or starting fresh, this is your complete reference for building fast, scalable, and SEO-friendly apps the Next.js 16 way.</p>"
-banner: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780768607/blog/1780768605_70af9472-4cab-4cbf-9176-488690e57e42.png"
+banner: "/media/blog/1780768605_70af9472-4cab-4cbf-9176-488690e57e42.webp"
 author: "Dimas Roger Widianto"
 topics:
   - "Frontend"

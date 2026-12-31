@@ -1,7 +1,7 @@
 ---
 title: "Kalend"
 summary: "<p>Kalend is a digital calendar platform for Indonesia and Malaysia that helps office workers actively plan their leaves, long weekends, and work schedules — not just look up public holidays.</p><p>The platform combines official holiday data, Javanese calendar system, planning tools (Leave Optimizer, Date Calculator, Weton Checker), and personal events in one modern interface. It also provides a Public REST API with full documentation for developers integrating holiday data into HR systems or payroll applications.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780761776/project/1780761774_1016bba0-37d2-4cd8-9813-388ad862e7dc.png"
+image: "/media/project/1780761774_1016bba0-37d2-4cd8-9813-388ad862e7dc.webp"
 repositoryUrl: null
 websiteUrl: "https://kalend.dimasroger.my.id/"
 technologies:
@@ -119,4 +119,4 @@ On the product side, this project reinforced the importance of defining MVP scop
 
 > ## Screenshots
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780762444/project/1780762441_6b9c4776-85d7-449a-8e44-87c2f9e64686.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780762466/project/1780762466_17c9c265-da99-4d2a-877c-f8854b745a25.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780762482/project/1780762482_32bb9ad8-6b7e-4369-9fc5-7d6e7d9ed808.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780762489/project/1780762489_90cd2b7b-745b-4353-a82f-c5ca0efb2912.png)
+![A image](/media/project/1780762441_6b9c4776-85d7-449a-8e44-87c2f9e64686.webp)![A image](/media/project/1780762466_17c9c265-da99-4d2a-877c-f8854b745a25.webp)![A image](/media/project/1780762482_32bb9ad8-6b7e-4369-9fc5-7d6e7d9ed808.webp)![A image](/media/project/1780762489_90cd2b7b-745b-4353-a82f-c5ca0efb2912.webp)

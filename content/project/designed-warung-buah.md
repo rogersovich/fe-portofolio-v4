@@ -1,7 +1,7 @@
 ---
 title: "Designed Warung Buah"
 summary: "<p>Designed \"<strong>Warung Buah</strong>\" as a self-learning UI/UX project using Figma. Created a full fruit marketplace app design, focusing on user experience with features like cart, product details, search, and filters. Enhanced my UI/UX design and Figma skills significantly.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667117/project/1780667116_2b4ec58b-0b5e-4c6b-8a88-1d946bc5347a.png"
+image: "/media/project/1780667116_2b4ec58b-0b5e-4c6b-8a88-1d946bc5347a.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -70,4 +70,4 @@ The "Warung Buah" project proved to be an invaluable journey in my growth as a d
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667047/project/1780667044_13a85d89-09e2-4127-a7ef-4b8b61b3028c.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667059/project/1780667058_dc33ee9a-a688-40a3-9cc5-f0caab2c4152.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667070/project/1780667070_b0712612-6a9e-4622-bf0c-6cb47c7f11d7.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667079/project/1780667079_3509d1d0-6340-4544-861b-9110d7d7eca2.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667087/project/1780667087_b22d0c4c-2fb4-4b36-a2e8-e7718d33424d.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667099/project/1780667098_3cb1fd75-956b-4556-93c6-a5fea39a3d09.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667106/project/1780667106_e461e489-a0c1-4681-afee-35a42ecd3e8b.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780667112/project/1780667112_be4c2560-d16a-4728-9a54-083a04c2ee2a.png)
+![A image](/media/project/1780667044_13a85d89-09e2-4127-a7ef-4b8b61b3028c.webp)![A image](/media/project/1780667058_dc33ee9a-a688-40a3-9cc5-f0caab2c4152.webp)![A image](/media/project/1780667070_b0712612-6a9e-4622-bf0c-6cb47c7f11d7.webp)![A image](/media/project/1780667079_3509d1d0-6340-4544-861b-9110d7d7eca2.webp)![A image](/media/project/1780667087_b22d0c4c-2fb4-4b36-a2e8-e7718d33424d.webp)![A image](/media/project/1780667098_3cb1fd75-956b-4556-93c6-a5fea39a3d09.webp)![A image](/media/project/1780667106_e461e489-a0c1-4681-afee-35a42ecd3e8b.webp)![A image](/media/project/1780667112_be4c2560-d16a-4728-9a54-083a04c2ee2a.webp)

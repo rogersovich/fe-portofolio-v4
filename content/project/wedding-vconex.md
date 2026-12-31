@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vconex"
 summary: "<p>Developed Wedding Vconex, an interactive digital wedding invitation website, as Frontend Developer using Vue.js &amp; Tailwind CSS. Features include an invite code, RSVP forms, ceremony live comments, and a photo gallery, enhancing guest experience and centralizing wedding details.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666283/project/1780666283_ca6f52cb-1a3e-4b66-a869-5f03c81b5566.png"
+image: "/media/project/1780666283_ca6f52cb-1a3e-4b66-a869-5f03c81b5566.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -60,4 +60,4 @@ Developing the "Wedding Vconex" website was a delightful and instructive experie
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666250/project/1780666250_43812fb4-6733-4960-bd48-20bb459ce873.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666260/project/1780666260_a22964f2-704d-47cd-8c03-daca6ac1f392.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666271/project/1780666270_8d518dab-922d-4fe4-be74-bd1b1b36e08d.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666280/project/1780666280_40fbdcc6-2e44-402d-aa86-8e4b40459cf5.png)
+![A image](/media/project/1780666250_43812fb4-6733-4960-bd48-20bb459ce873.webp)![A image](/media/project/1780666260_a22964f2-704d-47cd-8c03-daca6ac1f392.webp)![A image](/media/project/1780666270_8d518dab-922d-4fe4-be74-bd1b1b36e08d.webp)![A image](/media/project/1780666280_40fbdcc6-2e44-402d-aa86-8e4b40459cf5.webp)

@@ -1,7 +1,7 @@
 ---
 title: "Learning Management System"
 summary: "<p>As a Frontend Developer, I built a comprehensive <strong>Learning Management System</strong> using <strong>React.js, React Redux, and Chakra UI</strong>, backed by <strong>Golang</strong> and <strong>PostgreSQL</strong>. This platform centralizes academic administration, offering features for student task management, scheduling, and financial reporting, significantly enhancing efficiency for educational institutions.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665562/project/1780665562_d1f613a6-2307-4763-8c12-05382ba04e2b.png"
+image: "/media/project/1780665562_d1f613a6-2307-4763-8c12-05382ba04e2b.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -79,4 +79,4 @@ This project was an invaluable opportunity to grow as a Frontend Developer. I ga
 
 > ### **Screenshot**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665418/project/1780665413_7527571a-3caa-408f-9e56-dfb681fc9da2.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665438/project/1780665438_e37b699f-b128-45a4-9a7d-a2d6517c2995.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665453/project/1780665453_361ff2b4-64ea-40bf-9422-48e65752941c.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665466/project/1780665466_315bdc3a-39de-485a-94ec-ca759d58690a.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665494/project/1780665494_688de61b-65ce-4cac-82af-a33d82754843.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665544/project/1780665543_4490b7b5-e00e-4d12-9479-ac7749100bb5.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665559/project/1780665558_82f08673-e6d0-45f4-a655-10b472a55734.png)
+![A image](/media/project/1780665413_7527571a-3caa-408f-9e56-dfb681fc9da2.webp)![A image](/media/project/1780665438_e37b699f-b128-45a4-9a7d-a2d6517c2995.webp)![A image](/media/project/1780665453_361ff2b4-64ea-40bf-9422-48e65752941c.webp)![A image](/media/project/1780665466_315bdc3a-39de-485a-94ec-ca759d58690a.webp)![A image](/media/project/1780665494_688de61b-65ce-4cac-82af-a33d82754843.webp)![A image](/media/project/1780665543_4490b7b5-e00e-4d12-9479-ac7749100bb5.webp)![A image](/media/project/1780665558_82f08673-e6d0-45f4-a655-10b472a55734.webp)

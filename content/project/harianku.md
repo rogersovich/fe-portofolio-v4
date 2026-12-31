@@ -1,7 +1,7 @@
 ---
 title: "Harianku"
 summary: "<p>HarianKu is a <strong>mobile-first web app</strong> that helps users build consistent daily habits — plan weekly meals, track workouts, and manage pantry stock, all in one cheerful and easy-to-use platform. Built as a solo portfolio project using <strong>Next.js 14, Supabase, Cloudinary, and Cloudflare AI</strong>, featuring a streak &amp; reward system, AI-powered weekly summary, and a UX designed to be minimal, fun, and actually enjoyable to use every day.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780765890/project/1780765887_4523be12-9a19-44eb-95c1-0ba5d8e98e5d.png"
+image: "/media/project/1780765887_4523be12-9a19-44eb-95c1-0ba5d8e98e5d.webp"
 repositoryUrl: null
 websiteUrl: "https://harianku.dimasroger.my.id"
 technologies:
@@ -170,6 +170,6 @@ HarianKu is designed around the principle of **"Tap, don't type"** — every int
 
 > ## Screenshots
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780766760/project/1780766758_f91efaa5-8892-46bd-9568-a2712e9b0ffc.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780766768/project/1780766768_cc6c7e36-bbd0-4d5a-a891-88ddb01e7873.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780766779/project/1780766779_4d4c81a3-f537-4f38-a02a-d4533c913f02.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780766787/project/1780766787_05d7d04e-ca34-4caa-ad6e-8c9f05811932.png)
+![A image](/media/project/1780766758_f91efaa5-8892-46bd-9568-a2712e9b0ffc.webp)![A image](/media/project/1780766768_cc6c7e36-bbd0-4d5a-a891-88ddb01e7873.webp)![A image](/media/project/1780766779_4d4c81a3-f537-4f38-a02a-d4533c913f02.webp)![A image](/media/project/1780766787_05d7d04e-ca34-4caa-ad6e-8c9f05811932.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780766794/project/1780766794_d437d4bd-d1fd-4ade-a35a-32b0519d4cfc.png)
+![A image](/media/project/1780766794_d437d4bd-d1fd-4ade-a35a-32b0519d4cfc.webp)

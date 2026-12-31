@@ -1,7 +1,7 @@
 ---
 title: "Master Your Nuxt 3 State with Pinia: A Developer's Guide"
 summary: "<p>Ready to level up your Nuxt 3 state management? Look no further than <strong>Pinia</strong>! This deep dive explores how to expertly integrate Pinia into your Nuxt 3 projects, providing clear, actionable steps to define powerful stores, streamline your data flow, and unlock a truly next-level developer experience.</p>"
-banner: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780767544/blog/1780767542_0c00e26d-834e-47a4-8992-57d4444edefc.png"
+banner: "/media/blog/1780767542_0c00e26d-834e-47a4-8992-57d4444edefc.webp"
 author: "Dimas Roger Widianto"
 topics:
   - "Frontend"

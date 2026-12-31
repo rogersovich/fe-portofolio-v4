@@ -1,7 +1,7 @@
 ---
 title: "Pesantren SPP"
 summary: "<p>The motivation behind <strong>Pesantren SPP</strong> stemmed from a clear need to modernize and simplify administrative and financial operations within Islamic boarding schools (<em>pesantren</em>). The goal was to create a centralized, user-friendly system that enhances efficiency for the pesantren administration while fostering better communication and transparency between the institution and parents/guardians. This project aimed to replace traditional, often manual, processes with a streamlined digital solution, making interactions smoother and more accessible for everyone involved.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664872/project/1780664872_cb86a155-c04b-4ea9-b8b3-a5290c3b2b30.png"
+image: "/media/project/1780664872_cb86a155-c04b-4ea9-b8b3-a5290c3b2b30.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -73,12 +73,12 @@ This project was an invaluable learning experience. I gained deeper insights int
 
 > ### **Screenshoots:**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664817/project/1780664817_d99a1f38-925b-45b6-bbe8-9df1d866ad0b.png)
+![A image](/media/project/1780664817_d99a1f38-925b-45b6-bbe8-9df1d866ad0b.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664831/project/1780664831_da29de2f-952d-488c-874a-25ea72a935ee.png)
+![A image](/media/project/1780664831_da29de2f-952d-488c-874a-25ea72a935ee.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664843/project/1780664843_ceebb77c-ea9f-46db-baa0-65fdcadf59ef.png)
+![A image](/media/project/1780664843_ceebb77c-ea9f-46db-baa0-65fdcadf59ef.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664855/project/1780664855_e27d01a6-77cf-4d04-a128-fafa36ecb0a8.png)
+![A image](/media/project/1780664855_e27d01a6-77cf-4d04-a128-fafa36ecb0a8.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664868/project/1780664868_0de81f4b-0961-4280-b954-c0b2a8971196.png)
+![A image](/media/project/1780664868_0de81f4b-0961-4280-b954-c0b2a8971196.webp)

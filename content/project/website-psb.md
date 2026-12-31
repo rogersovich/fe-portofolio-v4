@@ -1,7 +1,7 @@
 ---
 title: "Website PSB"
 summary: "<p>As a Fullstack Developer, I built the <strong>Website PSB</strong> for a Bogor football club using <strong>React.js, Tailwind CSS, Laravel, and MySQL</strong>. The site features league standings, news, player profiles, and a member area for fans. This project significantly enhanced my fullstack integration and database management skills.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666398/project/1780666398_454907bd-d8b1-4c80-819e-3356986bcc2a.png"
+image: "/media/project/1780666398_454907bd-d8b1-4c80-819e-3356986bcc2a.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -84,6 +84,6 @@ Developing the "Website PSB" was an incredibly enriching experience that signifi
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666330/project/1780666329_afb77372-6c28-4b42-86b9-b602733bca7b.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666343/project/1780666343_5214836e-072e-4474-b49a-9fae40c577da.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666358/project/1780666357_99243411-2bd7-4a6d-be59-4e31340a0933.png)
+![A image](/media/project/1780666329_afb77372-6c28-4b42-86b9-b602733bca7b.webp)![A image](/media/project/1780666343_5214836e-072e-4474-b49a-9fae40c577da.webp)![A image](/media/project/1780666357_99243411-2bd7-4a6d-be59-4e31340a0933.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666366/project/1780666366_13ef9452-7ace-4458-a178-52f9b9f4b94b.png)
+![A image](/media/project/1780666366_13ef9452-7ace-4458-a178-52f9b9f4b94b.webp)

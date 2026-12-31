@@ -1,7 +1,7 @@
 ---
 title: "Sininis Contributor"
 summary: "<p>As a Frontend Developer, I built <strong>Sininis Contributor</strong>: a platform connecting users to job campaigns, with features for search, creation, profile management, and a full coin system (top-up, exchange, withdraw, loyalty). Developed with React.js, Tailwind CSS, TypeScript, Express.js, and MySQL.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665025/project/1780665023_7a09e43b-c5bb-40f3-aab3-856e5af74fa3.png"
+image: "/media/project/1780665023_7a09e43b-c5bb-40f3-aab3-856e5af74fa3.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -77,4 +77,4 @@ This project provided a significant opportunity to deepen my skills and understa
 
 > ### **Screenshoots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664931/project/1780664931_f02cc439-d072-4452-a498-ad6d5858cd36.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664948/project/1780664948_45e92c0d-a1f0-4dc8-9118-132d48e32d58.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664973/project/1780664973_d1c0e430-598c-4b08-86c7-a60c4887fb24.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664989/project/1780664989_8c775cfa-4985-48bf-8d79-49fae0be861e.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664998/project/1780664997_d3d3d804-a96c-4af7-bcaf-2a5cffc7f460.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780665020/project/1780665019_c6070b26-37a5-4149-b3ca-5e892ce2caf2.png)
+![A image](/media/project/1780664931_f02cc439-d072-4452-a498-ad6d5858cd36.webp)![A image](/media/project/1780664948_45e92c0d-a1f0-4dc8-9118-132d48e32d58.webp)![A image](/media/project/1780664973_d1c0e430-598c-4b08-86c7-a60c4887fb24.webp)![A image](/media/project/1780664989_8c775cfa-4985-48bf-8d79-49fae0be861e.webp)![A image](/media/project/1780664997_d3d3d804-a96c-4af7-bcaf-2a5cffc7f460.webp)![A image](/media/project/1780665019_c6070b26-37a5-4149-b3ca-5e892ce2caf2.webp)

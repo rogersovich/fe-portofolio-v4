@@ -1,7 +1,7 @@
 ---
 title: "How to Use Zustand with Next.js 15"
 summary: "<p>This guide explains how to integrate Zustand, a lightweight state management library, with Next.js 15. It covers installing Zustand, creating a simple counter store, and using it in a client component marked with 'use client'. The tutorial includes rendering the component on a page, adding persistence with Zustand middleware, and best practices like keeping stores simple and using TypeScript. It also addresses troubleshooting, such as hydration errors, and highlights Zustand’s compatibility with Next.js 15’s App Router and server components.</p>"
-banner: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780767554/blog/1780767554_ac6c399c-986e-4800-a595-8c59b847763b.png"
+banner: "/media/blog/1780767554_ac6c399c-986e-4800-a595-8c59b847763b.webp"
 author: "Dimas Roger Widianto"
 topics:
   - "Frontend"

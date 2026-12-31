@@ -1,7 +1,7 @@
 ---
 title: "Sininis Buzzer"
 summary: "<p>As a Frontend Developer, I built <strong>Sininis Buzzer</strong>, a platform connecting users with marketing buzzer services. It features service search, chat, recruitment, progress tracking, and dashboards, developed with Vue.js, Tailwind CSS, Vuetify, Express.js, and MySQL.</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666046/project/1780666045_9477ec58-55b1-4bfd-988d-5abfff639930.png"
+image: "/media/project/1780666045_9477ec58-55b1-4bfd-988d-5abfff639930.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -81,4 +81,4 @@ This project was a significant learning experience, allowing me to deepen my exp
 
 > ### **Screenshots**
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666014/project/1780666012_88c54b94-6c8d-455e-887d-d6aa48a7bed5.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666021/project/1780666021_284b0c77-f13c-41ea-bb13-bc4d354caf2a.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666033/project/1780666033_51d4b21c-a956-4dcb-8463-8267457f00b0.png)![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780666042/project/1780666042_475741de-4629-4306-93ab-bb7ea015c739.png)
+![A image](/media/project/1780666012_88c54b94-6c8d-455e-887d-d6aa48a7bed5.webp)![A image](/media/project/1780666021_284b0c77-f13c-41ea-bb13-bc4d354caf2a.webp)![A image](/media/project/1780666033_51d4b21c-a956-4dcb-8463-8267457f00b0.webp)![A image](/media/project/1780666042_475741de-4629-4306-93ab-bb7ea015c739.webp)

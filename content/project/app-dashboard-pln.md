@@ -1,7 +1,7 @@
 ---
 title: "Dashboard PLN"
 summary: "<p>I build and implemented a multi-role management system (Super Admin, Vendor, and Approval Committees), featuring real-time S-curve analytics, a 3-level e-signature workflow, and Excel integration</p>"
-image: "https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664623/project/1780664622_18c8f6e5-041e-434f-8218-fb0904a5517d.png"
+image: "/media/project/1780664622_18c8f6e5-041e-434f-8218-fb0904a5517d.webp"
 repositoryUrl: null
 websiteUrl: null
 technologies:
@@ -147,16 +147,16 @@ Auth: JWT
 
 > ### Screenshot
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664609/project/1780664604_338ac7b9-da4f-4a34-b6c2-1cd0e42db683.png)
+![A image](/media/project/1780664604_338ac7b9-da4f-4a34-b6c2-1cd0e42db683.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664673/project/1780664673_d01e39df-25dc-4be8-ba47-856d9a39ad06.png)
+![A image](/media/project/1780664673_d01e39df-25dc-4be8-ba47-856d9a39ad06.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664688/project/1780664688_75b6c7cc-6598-417c-b97b-5cd6605a82e5.png)
+![A image](/media/project/1780664688_75b6c7cc-6598-417c-b97b-5cd6605a82e5.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664717/project/1780664716_2c86ee9a-08c8-4ec0-abdf-18679ada7b8c.png)
+![A image](/media/project/1780664716_2c86ee9a-08c8-4ec0-abdf-18679ada7b8c.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664730/project/1780664730_d620e3a0-22e5-430b-a9e2-4657fd9a1ade.png)
+![A image](/media/project/1780664730_d620e3a0-22e5-430b-a9e2-4657fd9a1ade.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664742/project/1780664741_f4a7cc85-2c2a-4b38-86b5-4f42e677e1f7.png)
+![A image](/media/project/1780664741_f4a7cc85-2c2a-4b38-86b5-4f42e677e1f7.webp)
 
-![A image](https://res.cloudinary.com/dxlmdzryf/image/upload/v1780664753/project/1780664753_ce8b2a77-68d5-45ff-b4a4-97d5cfc73d12.png)
+![A image](/media/project/1780664753_ce8b2a77-68d5-45ff-b4a4-97d5cfc73d12.webp)
