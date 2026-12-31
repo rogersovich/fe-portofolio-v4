@@ -1,19 +1,20 @@
-// Uploads local draft images referenced as /uploads/... to Cloudinary and
-// rewrites the references to Cloudinary URLs.
+// Uploads local draft images referenced as /uploads/... to Cloudflare R2 (as WebP
+// variants) and rewrites the references to /media/... See config/images.mjs.
 //
 //   node scripts/upload-images.mjs          upload + rewrite
+//   node scripts/upload-images.mjs --dry-run  only show what would be uploaded
 //   node scripts/upload-images.mjs --stage  same, then `git add` (pre-commit hook);
 //                                           also fills missing publishedAt in staged .md files
 //   node scripts/upload-images.mjs --check  fail if any /uploads/ reference is left (build guard)
 import { createHash } from "node:crypto";
 import { execSync } from "node:child_process";
-import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmdirSync, writeFileSync } from "node:fs";
+import { basename, dirname, extname, join } from "node:path";
+import { IMAGE_BASE_URL, MEDIA_PREFIX } from "../config/images.mjs";
 
 const ROOT = process.cwd();
 const CONTENT_DIRS = ["content", "data"];
 const UPLOAD_REF = /\/uploads\/[^\s)"'<>]+/g;
-const CLOUDINARY_FOLDER = "portofolio-v4";
 
 const mode = process.argv[2] ?? "";
 
@@ -46,6 +47,10 @@ if (mode === "--check") {
         "  Run `npm run upload-images` and commit the result."
     );
   }
+  const usesMedia = files.some((f) => readFileSync(join(ROOT, f), "utf8").includes(MEDIA_PREFIX));
+  if (usesMedia && !IMAGE_BASE_URL) {
+    fail("Content uses /media/ images but IMAGE_BASE_URL in config/images.mjs is empty");
+  }
   process.exit(0);
 }
 
@@ -74,66 +79,58 @@ if (mode === "--stage") {
 // --- Upload ------------------------------------------------------------------
 
 if (refsByFile.size > 0) {
-  // Credentials live only in the local .env, never in the build
-  if (existsSync(join(ROOT, ".env"))) {
-    for (const line of readFileSync(join(ROOT, ".env"), "utf8").split("\n")) {
-      const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
-      if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
-    }
-  }
-  const { CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET } = process.env;
-  if (!CLOUDINARY_CLOUD_NAME || !CLOUDINARY_API_KEY || !CLOUDINARY_API_SECRET) {
-    fail(
-      "Found /uploads/ images but Cloudinary credentials are missing.\n" +
-        "  Set CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY and CLOUDINARY_API_SECRET in .env"
-    );
-  }
+  // Loaded only when needed: the build guard must run without sharp
+  const { ORIGINALS_DIR, buildVariants, findUnreachable, replaceInFile, requireR2Config, uploadObjects } =
+    await import("./lib/images.mjs");
+  const dryRun = mode === "--dry-run";
+  if (!dryRun) requireR2Config();
 
-  const { v2: cloudinary } = await import("cloudinary");
-  cloudinary.config({
-    cloud_name: CLOUDINARY_CLOUD_NAME,
-    api_key: CLOUDINARY_API_KEY,
-    api_secret: CLOUDINARY_API_SECRET,
-    secure: true,
+  const images = [...new Set([...refsByFile.values()].flat())].map((ref) => {
+    const localPath = join("public", decodeURI(ref));
+    if (!existsSync(join(ROOT, localPath))) fail(`${ref} is referenced but ${localPath} does not exist`);
+    // Content hash in the key: the same image always lands on the same object
+    const hash = createHash("sha1").update(readFileSync(join(ROOT, localPath))).digest("hex").slice(0, 16);
+    const folder = basename(dirname(localPath)).toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    return { ref, localPath, key: `${folder}/${hash}` };
   });
 
-  const uploaded = new Map();
-  for (const ref of new Set([...refsByFile.values()].flat())) {
-    const localPath = join(ROOT, "public", ref);
-    if (!existsSync(localPath)) fail(`${ref} is referenced but public${ref} does not exist`);
-
-    // Content hash as public_id: re-running never uploads the same image twice
-    const hash = createHash("sha1").update(readFileSync(localPath)).digest("hex").slice(0, 16);
-    const folder = `${CLOUDINARY_FOLDER}/${ref.split("/")[2]}`;
-    try {
-      const result = await cloudinary.uploader.upload(localPath, {
-        folder,
-        public_id: hash,
-        overwrite: false,
-        resource_type: "image",
-      });
-      uploaded.set(ref, result.secure_url);
-      console.log(`• ${ref} → ${result.secure_url}`);
-    } catch (err) {
-      fail(`Upload failed for ${ref}: ${err.message ?? err.error?.message ?? err}`);
-    }
+  if (dryRun) {
+    for (const { ref, key } of images) console.log(`• ${ref} → ${MEDIA_PREFIX}${key}.webp`);
+    console.log("\nDry run, nothing uploaded or changed.");
+    process.exit(0);
   }
 
-  for (const [file, refs] of refsByFile) {
-    let text = readFileSync(join(ROOT, file), "utf8");
-    for (const ref of refs) text = text.replaceAll(ref, uploaded.get(ref));
-    writeFileSync(join(ROOT, file), text);
-    changed.add(file);
+  const variants = [];
+  const originals = [];
+  for (const { localPath, key } of images) {
+    variants.push(...(await buildVariants(localPath, key)));
+    originals.push({ key: `originals/${key}${extname(localPath).toLowerCase()}`, file: localPath });
+  }
+  uploadObjects([...variants, ...originals]);
+
+  const missing = await findUnreachable(variants.map((v) => v.key));
+  if (missing.length) {
+    fail(`Uploaded, but not reachable at ${IMAGE_BASE_URL}:\n  ${missing.slice(0, 10).join("\n  ")}`);
   }
 
-  for (const ref of uploaded.keys()) {
-    const localPath = join(ROOT, "public", ref);
-    rmSync(localPath);
-    // Drop the now-empty slug folder too
-    const dir = dirname(localPath);
-    if (dir !== join(ROOT, "public", "uploads") && readdirSync(dir).length === 0) {
-      rmSync(dir, { recursive: true });
+  // Longest first, so "/uploads/a.png" never matches inside a longer path
+  const replacements = images
+    .map(({ ref, key }) => [ref, `${MEDIA_PREFIX}${key}.webp`])
+    .sort((a, b) => b[0].length - a[0].length);
+  for (const file of refsByFile.keys()) {
+    if (replaceInFile(file, replacements)) changed.add(file);
+  }
+
+  for (const { ref, localPath, key } of images) {
+    // Keep the original locally, out of public/ so it is never deployed
+    const kept = join(ROOT, ORIGINALS_DIR, `${key}${extname(localPath).toLowerCase()}`);
+    if (existsSync(join(ROOT, localPath))) {
+      mkdirSync(dirname(kept), { recursive: true });
+      renameSync(join(ROOT, localPath), kept);
+      const dir = dirname(join(ROOT, localPath));
+      if (dir !== join(ROOT, "public", "uploads") && readdirSync(dir).length === 0) rmdirSync(dir);
     }
+    console.log(`• ${ref} → ${MEDIA_PREFIX}${key}.webp`);
   }
 }
 

@@ -27,8 +27,11 @@ CLAUDE.md
 # DB dumps (contain user credentials)
 *.sql
 
-# Draft images, uploaded to Cloudinary by scripts/upload-images.mjs
+# Draft images, uploaded to R2 by scripts/upload-images.mjs
 public/uploads/
 
 # Wrangler local state
 .wrangler/
+
+# Local image originals and WebP variants (scripts/r2-images.mjs)
+.r2-images/

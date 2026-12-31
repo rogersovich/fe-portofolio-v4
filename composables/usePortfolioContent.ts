@@ -3,6 +3,13 @@ import experiencesData from "~/data/experiences.json";
 import technologiesData from "~/data/technologies.json";
 import testimonialsData from "~/data/testimonials.json";
 import topicsData from "~/data/topics.json";
+import {
+  IMAGE_BASE_URL,
+  IMAGE_WIDTHS,
+  MEDIA_PREFIX,
+  keyFromRef,
+  variantKey,
+} from "~/config/images.mjs";
 import type { TPublicBlog } from "~/types/blog.type";
 import type { TPublicProject } from "~/types/project.type";
 import type { TPublicProfile } from "~/types/about.type";
@@ -22,15 +29,25 @@ export const toTechSlug = (name: string) =>
     .replace(/-+/g, "-")
     .replace(/^-|-$/g, "");
 
-/** Adds Cloudinary auto format/quality (+ width) to an upload URL; other URLs pass through. */
-export const cloudinaryUrl = (url: string, width?: number) => {
-  if (!url || !url.includes("res.cloudinary.com") || !url.includes("/image/upload/")) {
-    return url;
+/**
+ * Resolves an image reference to a URL of about `width` pixels wide.
+ * - /media/... : WebP variant on R2, the smallest one that is wide enough
+ * - Cloudinary : resized by URL, never enlarged (only until the move to R2 is done)
+ * - anything else passes through
+ */
+export const imageUrl = (src: string, width = 1200) => {
+  if (!src) return src;
+  if (src.startsWith(MEDIA_PREFIX)) {
+    const variant = IMAGE_WIDTHS.find((w) => w >= width) ?? IMAGE_WIDTHS.at(-1)!;
+    return `${IMAGE_BASE_URL}/${variantKey(keyFromRef(src), variant)}`;
   }
-  const transform = ["f_auto", "q_auto", width ? `w_${width}` : null]
-    .filter(Boolean)
-    .join(",");
-  return url.replace("/image/upload/", `/image/upload/${transform}/`);
+  if (src.includes("res.cloudinary.com")) {
+    return src.replace(
+      "/image/upload/",
+      `/image/upload/f_auto,q_auto,c_limit,w_${width}/`
+    );
+  }
+  return src;
 };
 
 const slugFromPath = (path: string) => path.split("/").pop() as string;
@@ -66,10 +83,14 @@ const PROJECT_LIST_FIELDS = [
   "sortOrder",
 ] as const;
 
-const toPublicBlog = (b: any): TPublicBlog => ({
+// Cards are narrow, so lists load a smaller image than detail pages
+const CARD_WIDTH = 800;
+const DETAIL_WIDTH = 1200;
+
+const toPublicBlog = (b: any, width = DETAIL_WIDTH): TPublicBlog => ({
   id: b.path,
   title: b.title,
-  banner_url: cloudinaryUrl(b.banner, 1200),
+  banner_url: imageUrl(b.banner, width),
   summary: b.summary,
   slug: slugFromPath(b.path),
   is_highlight: b.isHighlight,
@@ -80,11 +101,11 @@ const toPublicBlog = (b: any): TPublicBlog => ({
   topics: b.topics.map((name: string) => ({ id: name, name })),
 });
 
-const toPublicProject = (p: any): TPublicProject => ({
+const toPublicProject = (p: any, width = DETAIL_WIDTH): TPublicProject => ({
   id: p.path,
   title: p.title,
   summary: p.summary,
-  image_url: cloudinaryUrl(p.image, 1200),
+  image_url: imageUrl(p.image, width),
   repository_url: p.repositoryUrl ?? "",
   website_url: p.websiteUrl ?? "",
   slug: slugFromPath(p.path),
@@ -109,7 +130,7 @@ export const fetchBlogs = async () => {
     .where("draft", "=", false)
     .select(...BLOG_LIST_FIELDS)
     .all();
-  return items.map(toPublicBlog).sort(byLatestDesc);
+  return items.map((b) => toPublicBlog(b, CARD_WIDTH)).sort(byLatestDesc);
 };
 
 /** All published projects ordered by sortOrder (body excluded). */
@@ -119,7 +140,7 @@ export const fetchProjects = async () => {
     .select(...PROJECT_LIST_FIELDS)
     .all();
   return items
-    .map(toPublicProject)
+    .map((p) => toPublicProject(p, CARD_WIDTH))
     .sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0));
 };
 
@@ -182,7 +203,7 @@ export const getProfile = (): TPublicProfile => {
     about: {
       title: aboutData.title,
       description_html: aboutData.descriptionHtml,
-      avatar_url: cloudinaryUrl(aboutData.avatarUrl, 400),
+      avatar_url: imageUrl(aboutData.avatarUrl, 400),
     },
     current_work: current
       ? {
@@ -207,7 +228,7 @@ export const getProfile = (): TPublicProfile => {
       summary_html: e.summaryHtml,
       from_date: e.fromDate,
       to_date: e.toDate,
-      comp_image_url: cloudinaryUrl(e.compImageUrl, 160),
+      comp_image_url: imageUrl(e.compImageUrl, 160),
       is_current: e.isCurrent,
     })),
   };

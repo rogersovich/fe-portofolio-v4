@@ -8,11 +8,11 @@ Personal portfolio built with Nuxt 3. Fully static: all content lives in this re
 - 👤 **About**: profile, skills, certificates, and experience timeline
 - 🎯 **Fun Facts** and **Useful Websites** pages
 - 🌙 Dark/light mode, 📱 responsive, 📈 Umami analytics
-- 🖼️ Images on Cloudinary, uploaded automatically on commit
+- 🖼️ Images on Cloudflare R2 as WebP, uploaded automatically on commit
 
 ## 🛠️ Tech Stack
 
-Nuxt 3, Vue 3, TypeScript, Nuxt Content v3, Tailwind CSS, PrimeVue 4, VueUse, @vueuse/motion, highlight.js, Cloudinary.
+Nuxt 3, Vue 3, TypeScript, Nuxt Content v3, Tailwind CSS, PrimeVue 4, VueUse, @vueuse/motion, highlight.js, Cloudflare Workers + R2.
 
 ## 🚀 Quick Start
 
@@ -69,8 +69,9 @@ The file name is the URL slug: `content/blog/belajar-pinia.md` → `/blog/belaja
 
 2. Put the images in `public/uploads/belajar-pinia/`. They show up in `npm run dev` straight away.
 3. `git add content && git commit`. The pre-commit hook then:
-   - uploads every `/uploads/...` image to Cloudinary,
-   - replaces the paths with Cloudinary URLs and deletes the local files,
+   - converts every `/uploads/...` image to WebP and uploads it to R2,
+   - checks that the images are publicly reachable, then replaces the paths with `/media/...`,
+   - moves the original files to `.r2-images/originals/` (gitignored),
    - adds `publishedAt` (today) if it is missing.
 4. `git push`. Cloudflare rebuilds and deploys automatically.
 
@@ -104,12 +105,30 @@ sortOrder: 1          # position on /project (ascending)
 
 Technology names should match `data/technologies.json`, which provides the link. Icons come from `public/images/tech/`.
 
-## 🖼️ Images & Cloudinary
+## 🖼️ Images on Cloudflare R2
 
-- Copy `.env.example` to `.env` and fill in the Cloudinary credentials. They are only used on your machine by the hook and `npm run upload-images`, never in the build.
-- Uploads go to `portofolio-v4/<slug>/<content-hash>`. The same image is never uploaded twice.
-- `npm run generate` fails if any `/uploads/` path is left, so a local image can never reach production.
-- Displayed Cloudinary images get `f_auto,q_auto,w_…` automatically (`cloudinaryUrl` in `composables/usePortfolioContent.ts`).
+All settings are in `config/images.mjs`: the public base URL, the bucket name, and the image widths. Changing the image domain means changing one line.
+
+- Content refers to images as `/media/<folder>/<name>.webp`, without a host.
+- R2 has no automatic resizing, so each image is stored as `<name>-400.webp`, `-800.webp` and `-1200.webp` (never enlarged). `imageUrl()` in `composables/usePortfolioContent.ts` picks the size.
+- The original files are backed up in the bucket under `originals/`.
+- Uploads use your own `npx wrangler@4 login` session. No API key, no `.env`.
+- `npm run upload-images -- --dry-run` shows what the commit hook would upload.
+- `npm run generate` fails if a `/uploads/` path is left, or if `/media/` is used while the base URL is empty.
+
+### Moving the existing Cloudinary images (one time)
+
+Content still points to Cloudinary until the last step. Every command can be re-run safely.
+
+1. `npx wrangler@4 login`
+2. Create the bucket and connect a public domain to it (bucket → **Settings** → **Custom Domains** → **Add**). The domain's DNS must be on the same Cloudflare account.
+3. Fill in `IMAGE_BASE_URL` and `R2_BUCKET` in `config/images.mjs`.
+4. `npm run r2 download`, then `npm run r2 variants`
+5. `npm run r2 upload` (dry run), then `npm run r2 upload -- --yes`
+6. `npm run r2 rewrite` (dry run), then `npm run r2 rewrite -- --write`. It first checks that every image is reachable on R2 and changes nothing if one is missing.
+7. `npm run generate`, check with `npm run preview`, commit.
+
+The `*.r2.dev` URL of a bucket is rate limited and only meant for testing.
 
 ## ☁️ Deploy: Cloudflare Workers (static assets)
 
@@ -117,14 +136,14 @@ Technology names should match `data/technologies.json`, which provides the link.
 
 First-time setup:
 
-1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Import a repository** → pick `fe-portofolio-v4`.
+1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Import a repository** → pick `my-portofolio-v4`.
 2. Fill in:
    - Project name: `fe-portofolio-v4` (must match `name` in `wrangler.jsonc`)
    - Build command: `npm run generate`
    - Deploy command: `npx wrangler deploy`
 3. **Advanced settings** → **Build variables**: `NODE_VERSION` = `22`
 4. **Deploy**, then check the site on the `*.workers.dev` URL.
-5. Worker → **Settings** → **Domains & Routes** → **Add** → **Custom domain** → `dimasroger.com`.
+5. Worker → **Settings** → **Domains & Routes** → **Add** → **Custom domain** → `dimasroger.my.id`. This only works once the domain's DNS is managed by Cloudflare.
 
 After that, every push to `main` deploys automatically.
 
@@ -142,4 +161,4 @@ MIT
 
 ## 👨‍💻 Author
 
-**Dimas Roger Widianto**: [dimasroger.com](https://dimasroger.com) · [@rogersovich](https://github.com/rogersovich)
+**Dimas Roger Widianto**: [dimasroger.my.id](https://dimasroger.my.id) · [@rogersovich](https://github.com/rogersovich)

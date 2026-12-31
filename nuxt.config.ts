@@ -40,7 +40,7 @@ export default defineNuxtConfig({
   plugins: [],
   image: {
     // Static hosting has no IPX server; serve images as-is
-    // (Cloudinary URLs get their own f_auto/q_auto transform via cloudinaryUrl)
+    // (sizes are picked by imageUrl() in composables/usePortfolioContent.ts)
     provider: "none",
   },
   content: {

@@ -1,5 +1,5 @@
 <template>
-  <img :src="cloudinaryUrl(src, 1200)" :alt="alt" :width="width" :height="height" loading="lazy" />
+  <img class="tiptap-image-item" :src="imageUrl(src, 1200)" :alt="alt" :width="width" :height="height" loading="lazy" />
 </template>
 <script setup lang="ts">
 defineProps<{

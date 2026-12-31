@@ -7,7 +7,7 @@
   </div>
 </template>
 <script setup lang="ts">
-const siteUrl = 'https://dimasroger.com' 
+const siteUrl = 'https://dimasroger.my.id' 
 useSeoMeta({
   title: 'Home | Portofolio',
   ogTitle: 'Home | Portofolio',

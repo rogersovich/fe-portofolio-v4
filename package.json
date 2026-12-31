@@ -8,6 +8,7 @@
     "generate": "node scripts/upload-images.mjs --check && nuxt generate",
     "preview": "npx serve .output/public",
     "upload-images": "node scripts/upload-images.mjs",
+    "r2": "node scripts/r2-images.mjs",
     "postinstall": "nuxt prepare",
     "prepare": "simple-git-hooks || true"
   },
@@ -40,7 +41,7 @@
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^6.12.2",
     "@primevue/nuxt-module": "^4.3.3",
-    "cloudinary": "^2.11.0",
+    "sharp": "^0.32.6",
     "simple-git-hooks": "^2.14.0",
     "turndown": "^7.2.4",
     "turndown-plugin-gfm": "^1.0.2"
