@@ -176,7 +176,7 @@ const exploreMore = () => {
 
 const getMyResume = () => {
   window.open(
-    "https://drive.google.com/file/d/1SsDNcOAuKVXWib6fkJBsfIL6GDV42Bg-/view?usp=sharing",
+    "/cv-dimas-roger-widianto.pdf",
     "_blank"
   );
 };
