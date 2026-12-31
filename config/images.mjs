@@ -4,7 +4,7 @@
 export const IMAGE_BASE_URL = "";
 
 /** Name of the R2 bucket that `npm run r2` and the pre-commit hook upload to. */
-export const R2_BUCKET = "";
+export const R2_BUCKET = "portofolio-images";
 
 /** Every image exists as WebP in each of these widths (never enlarged). */
 export const IMAGE_WIDTHS = [400, 800, 1200];
