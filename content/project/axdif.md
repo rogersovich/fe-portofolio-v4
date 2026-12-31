@@ -17,6 +17,9 @@ updatedAt: "2026-12-31T18:00:00"
 isHighlight: true
 sortOrder: 0
 ---
+::demo-video{src="/videos/axdif-motion.mp4" poster="/images/projects/axdif-motion-poster.webp" label="Short motion video about Axdif: tasks, claims, AI and the Angular upgrade"}
+::
+
 > ### The Problem
 
 Companies often use separate tools for tasks, attendance, leave and expense claims. **Axdif**, a product by Elabram, puts them in one app: employees submit requests, managers approve them, and HR gets the reports.
@@ -105,7 +108,11 @@ I upgraded the main web app from Angular 12 to 22, ten major versions. The work 
 
 > ### Screenshots
 
-All screenshots use a test account with sample data.
+All screenshots use a test account with sample data. The task board is filled with illustrated sample tasks.
+
+#### Task Board
+
+![Axdif task board with sample tasks in four columns](/images/projects/axdif-task-board.webp)
 
 #### Home
 
