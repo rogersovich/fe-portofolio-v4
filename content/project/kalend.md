@@ -17,103 +17,65 @@ updatedAt: "2026-06-07T00:28:40"
 isHighlight: true
 sortOrder: 1
 ---
-> ## Project Background
+> ## The Problem
 
-Existing Indonesian digital calendars are passive — users can only check red dates without any tools to plan actively. There is no platform that combines official holidays, local calendar systems, and planning tools in one place.
+Most Indonesian digital calendars only show public holidays. They don't help you decide when to take leave.
 
-Kalend was built to fill that gap. The platform helps Indonesian and Malaysian office workers actively plan their leaves, long weekends, and work schedules. It also serves developers who need reliable holiday data via REST API for HR systems, payroll, or chatbots.
-
-Built from scratch as a solo developer in approximately 6 weeks part-time.
+Kalend combines official holidays, the Javanese calendar and planning tools for office workers in Indonesia and Malaysia. It also gives developers holiday data through an API. I designed and built it alone in about six weeks, part-time.
 
 ---
 
 > ## Key Features
 
-#### Indonesia & Malaysia Calendar
+- **Calendar:** year, month and day views with national holidays, joint leave and Javanese dates.
 
-Year, month, and day detail views — complete with national holidays, joint leaves, and Javanese calendar system. Every page is statically generated (SSG) for optimal performance.
+- **Long weekends:** finds every long weekend in the year, with a filter for its length.
 
-#### Automatic <mark>Long Weekends</mark>
+- **Leave optimizer:** suggests which days to take off to get the longest break from the fewest leave days.
 
-All long weekend periods throughout the year are detected automatically, with filters by minimum day count (3, 4, 5+ days).
+- **Date calculator:** date differences, working days, day names and age.
 
-#### Leave Optimizer
+- **Weton checker:** calculates the Javanese weton and neptu for any date from 1900 to 2100.
 
-A tool that recommends the best leave-taking strategy — calculating combinations with the highest holiday-to-leave ratio using minimal leave days.
+- **Public API:** free for up to 100 requests a day, with documentation and API keys.
 
-#### Date Calculator
+- **PDF export:** download any month as an A4 calendar.
 
-Five functions in one tool: date difference, add/subtract days, count working days in a range, day name lookup, and age calculator with next birthday countdown.
+- **Accounts:** save personal events and check API usage.
 
-#### <mark>Weton Jawa</mark> Checker
+---
 
-Calculates weton and neptu based on the input date, computed entirely client-side using an anchor date algorithm — no database call required, available for the range 1900–2100.
+> ## How It Works
 
-#### Public <mark>REST API</mark>
+- **Fast calendar pages:** each year and month is generated in advance, so pages don't wait for the server.
 
-An open API with a free tier of 100 requests per day. Developers can generate an API key from the dashboard and integrate holiday data directly into their applications. Full documentation available via Mintlify.
+- **Weton without a database:** it is calculated in the browser from one known reference date.
 
-#### <mark>PDF Export</mark>
+- **Two countries, one data model:** a holiday can be national or belong to one region, which Malaysia needs.
 
-Monthly calendars can be downloaded as A4 landscape PDF, generated directly in the browser using @react-pdf/renderer — no server processing required.
+- **Yearly updates:** I add new holidays through an admin page that shows a preview before importing.
 
-#### User Events & Dashboard
+---
 
-Logged-in users can add personal events that appear on the calendar, monitor API key usage, and manage their account from an integrated dashboard.
+> ## Challenges
+
+- **Clear URLs:** the default calendar and the country calendars could clash. I solved it by always using a country prefix, such as `/id/2026` and `/my/2026`.
+
+- **Leave optimizer:** it has to compare many combinations of leave days and still run quickly in the browser.
+
+- **Scope:** I had planned more than 13 features, so I separated must-haves from extras to finish on time.
 
 ---
 
 > ## Tech Stack
 
-- **Frontend:** Next.js 14 (App Router), TypeScript, Tailwind CSS, shadcn/ui
+- **Frontend:** Next.js 14, TypeScript, Tailwind CSS, shadcn/ui
 
-- **Backend & Database:** Supabase (PostgreSQL), Prisma ORM
+- **Backend:** Supabase (PostgreSQL), Prisma
 
-- **Auth:** Supabase Auth — Google OAuth & Email/Password
+- **Login:** Google and email, with Supabase Auth
 
-- **Email:** Resend
-
-- **PDF Generation:** @react-pdf/renderer (client-side)
-
-- **API Docs:** Mintlify
-
-- **Deployment:** Vercel
-
----
-
-> ## Technical Highlights
-
-- **Static Site Generation per calendar page** — every year/month combination is pre-rendered so there is no server computation per request. Target LCP under 2.5 seconds.
-
-- **Client-side Weton algorithm** — weton and neptu are calculated using an anchor date (1 January 1900 = Minggu Wage) without storing data in the database, avoiding query overhead for a stateless feature.
-
-- **Rate limiting via database row count** — a simple and maintainable implementation using Supabase row count on the ApiUsageLog table per api\_key per day, without additional infrastructure.
-
-- **Multi-region holiday schema** — the Holiday model supports federal vs. regional holidays in Malaysia using a nullable regionId, allowing one schema to accommodate both countries with different data structures.
-
-- **Admin import panel** — holiday data is managed via an admin page with JSON upload, preview before import, Add/Update modes, and a progress indicator — no direct database access needed for annual data updates.
-
----
-
-> ## Challenges & Learnings
-
-One of the biggest challenges was designing an unambiguous URL routing structure between the default Indonesian calendar and per-country calendars in Next.js App Router. The final decision to consistently use a country prefix (`/id/2026`, `/my/2026`) resolved potential conflicts between dynamic segments.
-
-Building the Leave Optimizer also required a careful algorithmic approach — computing all leave day combinations that maximize the holiday ratio, then sorting by efficiency, within a reasonable client-side execution time.
-
-On the product side, this project reinforced the importance of defining MVP scope strictly from the start. With more than 13 features in the PRD, disciplined prioritization between must-have and nice-to-have was key to finishing within a realistic timeline.
-
----
-
-> ## Outcome
-
-- Platform is live and publicly accessible
-
-- Public API with complete documentation, ready for developer use
-
-- Core Web Vitals meet targets: LCP < 2.5s, CLS < 0.1, INP < 200ms
-
-- Codebase structured with scalable folder conventions for Phase 2 feature additions
+- **Other:** Resend, React PDF, Mintlify, Vercel
 
 ---
 
